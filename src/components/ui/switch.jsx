@@ -1,0 +1,2 @@
+import React from 'react';
+export function Switch({checked,onCheckedChange}){return(<label className="inline-flex cursor-pointer items-center"><input type="checkbox" className="peer sr-only" checked={checked} onChange={(e)=>onCheckedChange?.(e.target.checked)}/><span className="h-5 w-10 rounded-full bg-white/20 peer-checked:bg-emerald-500 transition relative"><span className="absolute left-0 top-0 h-5 w-5 translate-x-0 peer-checked:translate-x-5 rounded-full bg-white transition"/></span></label>)}
